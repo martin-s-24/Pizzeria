@@ -64,7 +64,7 @@ public class Pizzeria {
     // ----------------------------------------------------
     // Método principal del ejercicio
     // ----------------------------------------------------
-    public int calcProdMasVendidoCliente(int numCliente) {
+        public int calcProdMasVendidoCliente(int numCliente) {
     Cliente persona = this.clientes.get(numCliente);
 
     ArrayList<Integer> indicesCatalogo = new ArrayList<>(); // índices en this.items
@@ -119,6 +119,4 @@ public class Pizzeria {
     // Retornar el índice dentro de this.items (catálogo global)
     return indicesCatalogo.get(posMax);
 }
-
-
 }
